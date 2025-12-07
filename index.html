@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zakaria Iouiri — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-p1CmX0gXkq3KfQ3WlJqg3u9V1WJ2e6qv3b2b4x3s0z/9JzqKx9FqEo5u1u5r6q3n5vYkq1s9m2s1t0r7z1YxQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <meta name="description" content="Zakaria Iouiri - Developer Portfolio" />
+
+  <link rel="stylesheet" href="./style/style.css">
+
+</head>
+
+<body>
+  <div class="wrap" id="app">
+
+    <header>
+      <div class="brand">
+        <div class="logo">ZI</div>
+        <div class="name">
+          <div class="who">Zakaria Iouiri</div>
+          <div class="what">Frontend developer</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+        <a class="btn" href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </div>
+    </header>
+
+    <main class="intro" aria-labelledby="hero-title">
+      <h1 id="hero-title">Hi — I'm Zakaria. I build simple, usable web apps.</h1>
+      <p>I focus on clean code, performant UI and delightful developer experiences. Dark, minimal & modern.</p>
+
+      <div class="skills-row" aria-hidden="false">
+        <span class="chip"><i class="fa-solid fa-code"></i> JavaScript</span>
+        <span class="chip"><i class="fa-solid fa-code"></i> Tailwind</span>
+        <span class="chip"><i class="fa-brands fa-react"></i> ReactJs</span>
+        <span class="chip"><i class="fa-solid fa-server"></i> NodeJs</span>
+      </div>
+
+      <div class="spacer"></div>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 class="panel-title" id="projects-title">Selected Projects</h2>
+
+        <div class="projects" id="projects-list">
+        </div>
+
+      </section>
+
+      <div class="spacer"></div>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 class="panel-title" id="contact-title">Get in touch</h2>
+        <p class="muted">Email: <a class="link" href="mailto:hello@zakaria.dev">hello@zakaria.dev</a> — or connect on
+          GitHub / LinkedIn.</p>
+      </section>
+
+    </main>
+
+    <!-- Right column / Sidebar -->
+    <aside class="sidebar" aria-labelledby="about-title">
+      <h3 class="panel-title" id="about-title">About</h3>
+      <div class="info-list">
+        <div class="info-row"><i class="fa-solid fa-location-dot"></i> Casablanca, Morocco</div>
+        <div class="info-row"><i class="fa-solid fa-graduation-cap"></i> Computer Science</div>
+        <div class="info-row"><i class="fa-solid fa-gear"></i> Tools: VSCode · Git · CLI</div>
+        <div class="info-row"><i class="fa-solid fa-heart"></i> Interested in clean UX & systems</div>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div>
+        <a class="btn" href="#projects"><i class="fa-solid fa-eye"></i> View Projects</a>
+        <a class="btn" href="https://github.com/" target="_blank" style="margin-left:8px"><i
+            class="fa-brands fa-github"></i> GitHub</a>
+      </div>
+    </aside>
+
+    <footer>
+      © <strong>Zakaria Iouiri</strong> · Built with a tiny bit of neon · Minimal & fast
+    </footer>
+
+  </div>
+
+  <script src="./script/script.js">
+
+  </script>
+</body>
+
+</html>
